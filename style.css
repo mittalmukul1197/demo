@@ -1,0 +1,142 @@
+body{
+            display: flex;
+            justify-content: center;
+            
+            min-height: 100vh;
+            gap: 50px;
+            
+        }
+        .universal {
+            
+            width: 1000px;
+            height: 500px;
+            background-color: rgb(169, 166, 89);
+            /* border: 3px solid black; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-self: center;
+           
+        }
+
+        .container {
+            width: 95%;
+            height: 90%;
+            /* background-color: bisque; */
+
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .main {
+            display: flex;
+            height: 75%;
+            gap: 10px;
+        }
+
+        .bg1 {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+/* 
+            background-color: bisque; */
+            /* border: 2px solid black; */
+            /* gap: 10px; */
+        }
+
+        .b1 {
+            width: 100%;
+            height: 40%;
+            background-color: green;
+        }
+
+        .d1 {
+            width: 100%;
+            height: 60%;
+            
+            display: flex;
+            gap: 10px;
+        }
+
+        .b2 {
+            width: 50%;
+            
+            background-color: plum;
+        }
+
+        .b3 {
+            width: 50%;
+        
+            background-color: yellow
+        }
+
+        .bg2 {
+            width: 25%;
+
+            /* background-color: palegreen; */
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .b4 {
+            width: 100%;
+            height: 50%;
+            background-color: orangered;
+
+
+        }
+
+        .b5 {
+            width: 100%;
+            height: 50%;
+            background-color: purple;
+
+
+        }
+
+
+
+        .bg3 {
+            width: 25%;
+
+            /* background-color: bisque; */
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .b6 {
+            width: 100%;
+            height: 50%;
+            background-color: grey;
+        }
+
+        .b7 {
+            width: 100%;
+            height: 50%;
+            background-color: brown;
+        }
+
+        .bg4 {
+            width: 100%;
+            height: 25%;
+            /* background-color: white; */
+            display: flex;
+            gap: 10px;
+        }
+
+        .b8 {
+            width: 30%;
+            height: 100%;
+            background-color: greenyellow;
+        }
+
+        .b9 {
+            width: 70%;
+            height: 100%;
+            background-color: palevioletred;
+        }
+    
